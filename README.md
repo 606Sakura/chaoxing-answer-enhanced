@@ -58,11 +58,19 @@ $env:PUBLIC_API_URL="https://你的API域名"
 pnpm --filter @xxt/userscript build
 ```
 
-产物位于 `apps/userscript/dist/xxt-answer-enhanced.user.js`；在 ScriptCat
-新建脚本并粘贴或本地导入。**发布前**把 ScriptCat 的 `@connect` 列表改成
-实际后端域名（目前模板包含 `cx.icodef.com`、`127.0.0.1`、`localhost`；
-生产环境请用 HTTPS 域名替换并重新构建），然后安装并点击右下角“答题”配置
-后端地址、题库 Token、LLM API Key。不要使用仓库里没有预置的真实密钥。
+产物位于 `apps/userscript/dist/xxt-answer-enhanced.user.js`。在 ScriptCat
+选择“导入脚本 → 链接导入”，粘贴 raw 直链：
+
+```text
+https://raw.githubusercontent.com/606Sakura/chaoxing-answer-enhanced/master/apps/userscript/dist/xxt-answer-enhanced.user.js
+```
+
+也可以用“本地导入”或直接粘贴该文件内容。`xxt-answer-enhanced.user.js`
+是带 `==UserScript==` 元数据头的导入文件；`.standalone.js` 是脚本主体，
+不要用于直接导入。**发布前**把 ScriptCat 的 `@connect` 列表改成实际后端
+域名（目前模板包含 `cx.icodef.com`、`127.0.0.1`、`localhost`；生产环境
+请用 HTTPS 域名替换并重新构建），然后安装并点击右下角“答题”配置后端
+地址、题库 Token、LLM API Key。不要使用仓库里没有预置的真实密钥。
 
 ## Docker 部署（VPS / NAS）
 

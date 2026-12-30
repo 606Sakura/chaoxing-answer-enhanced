@@ -11,3 +11,7 @@ Thumbs.db
 artifacts/
 release/
 tmp/
+
+# 供 ScriptCat 链接导入发布的用户脚本产物（其余 dist 仍忽略）
+!apps/userscript/dist/
+!apps/userscript/dist/xxt-answer-enhanced.user.js
