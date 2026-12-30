@@ -1,0 +1,21 @@
+{
+  "name": "chaoxing-answer-enhanced",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev:server": "pnpm --filter @xxt/server dev",
+    "start": "pnpm --filter @xxt/server start",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "test:protocol": "pnpm --filter @xxt/protocol test",
+    "test:adapters": "pnpm --filter @xxt/adapters test",
+    "test:server": "pnpm --filter @xxt/server test",
+    "test:userscript": "pnpm --filter @xxt/userscript test",
+    "pack:source": "node scripts/pack-source.mjs"
+  }
+}

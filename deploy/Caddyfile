@@ -1,0 +1,12 @@
+{$API_DOMAIN:api.example.com} {
+    encode zstd gzip
+    request_body {
+        max_size 8MB
+    }
+    reverse_proxy xxt-answer-api:8787
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+        -Server
+    }
+}
